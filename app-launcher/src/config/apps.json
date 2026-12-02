@@ -1,0 +1,57 @@
+{
+  "portal": {
+    "title": "PORTÁL APLIKASAUN DIJITÁL MINISTÉRIU",
+    "subtitle": "Asesu Sentralizadu ba Aplikasaun Governu",
+    "ministry": "Ministériu do Interior — Repúblika Demokrátika Timor-Leste",
+    "welcomeMessage": "Benvindu Mai iha Sistema Digital Integradu Ministerio do Interior -SITMI",
+    "version": "1.0.0",
+    "logo": "/images/logo-mi.png",
+    "user": {
+      "name": "Portál Funsionáriu Ministériu",
+      "role": "Asesu Ofisiál Governu",
+      "authenticated": true
+    }
+  },
+  "settings": {
+    "openMode": "newTab",
+    "showInactive": true
+  },
+  "applications": [
+    {
+      "id": 1,
+      "name": "DADUS MINISTERIU DO INTERIOR",
+      "description": "Sistema Integradu ba Jestaun no Administrasaun Ministeriu do Interior.",
+      "url": "http://localhost/DB_MI/public/login",
+      "icon": "landmark",
+      "image": "/images/interior-3d.png",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "FINANSAS",
+      "description": "Sistema Jestaun Finansas no Orsamentu.",
+      "url": "http://localhost/finansas/public",
+      "icon": "wallet",
+      "image": "/images/finance-3d.png",
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "name": "APROVISIONAMENTO",
+      "description": "Sistema Jestaun Aprovisionamentu no Procurement.",
+      "url": "http://localhost/aprovisionamento/public",
+      "icon": "shopping-cart",
+      "image": "/images/procurement-3d.png",
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "name": "DNPCC",
+      "description": "Sistema Jestaun Dadus no Programa DNPCC.",
+      "url": "http://localhost/dnpcc/public",
+      "icon": "users",
+      "image": "/images/dnpcc-3d.png",
+      "status": "active"
+    }
+  ]
+}
